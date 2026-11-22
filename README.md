@@ -1,26 +1,23 @@
 # Hi, I'm Marinos 👋
 
 Second-year student at the Department of Informatics and Telecommunications of the
-University of the Peloponnese, focused on **offensive security** and **OSINT**.
-I'm working toward penetration testing and red teaming, with a long-term goal in
-defense tech. I'm also the founder of STAMX Tech, a small technology company
-working on IoT hardware and web applications.
+University of the Peloponnese. I'm also the founder of STAMX Tech, a small
+technology company working on IoT hardware and web applications.
 
-I've spent years building hardware and software, so I like understanding how
-systems work before I try to break them.
+I've spent years building hardware and software, and that's what led me to
+**cybersecurity**: once you know how systems are built, you start wondering how
+they can be broken, and how to protect them.
 
-## 🔐 Currently learning
+## 🔐 Cybersecurity
 
-- ✅ TryHackMe: Pre Security
-- 🔄 TryHackMe: Cyber Security 101
-- ⏭️ Next: Jr Penetration Tester → Hack The Box
-- 🐧 Linux & scripting fundamentals (Bash, Python)
+Cybersecurity is the field I've chosen to focus on, and I'm heading toward
+**offensive security**: thinking like an attacker to find weaknesses before
+someone else does. I'm also interested in **OSINT**, where security meets my
+background in building tools that collect and analyze real-world data.
 
-## 🛰️ OSINT
-
-Open-source intelligence is where my interest in security and my building
-background meet: collecting public data, analyzing it, and turning it into
-something useful. **Aegean Overwatch** is my main project in this space.
+I'm building my foundations step by step through hands-on platforms like
+TryHackMe and Hack The Box, alongside my university studies, and documenting
+what I learn along the way. Long term, I want to work in security and defense tech.
 
 ## 🛠️ What I've built
 
@@ -34,7 +31,7 @@ something useful. **Aegean Overwatch** is my main project in this space.
 - **Languages:** C, C++, Python, JavaScript, Bash
 - **Hardware:** ESP32, Arduino, sensors
 - **Web:** React, Next.js, Three.js, Supabase, Vercel
-- **Security:** Linux, Nmap, Burp Suite *(growing as I learn)*
+- **Security:** Linux and the core tools I'm learning *(growing as I go)*
 
 ## 🧩 Background
 
