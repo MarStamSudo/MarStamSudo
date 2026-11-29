@@ -1,30 +1,24 @@
 # Marinos Stamatopoulos
 
-Informatics and Telecommunications student at the University of the Peloponnese
-(2nd year).
+Informatics and Telecommunications student at the University of the Peloponnese (2nd year).
 
-My focus is cybersecurity, specifically offensive security. I'm also interested
-in OSINT. I'm currently building my foundations through TryHackMe and Hack The Box
-alongside my studies.
+Software developer and cybersecurity enthusiast focusing on **offensive security**, **OSINT**, and **building production web/systems applications**. Currently sharpening my foundations through TryHackMe, Hack The Box, and open-source contributions alongside my studies.
 
-## Projects
+### Projects
+* **[Aegean Overwatch](https://github.com/MarStamSudo)** – OSINT tool for real-time ADS-B air traffic analysis and anomaly tracking over the Aegean *(Python, APIs, Data Analysis — in development)*
+* **[YourLightAR](https://apps.shopify.com/partners/stamx)** – AI-powered Shopify app that converts product photos into 3D models viewable in WebAR. Live on the Shopify App Store *(React, Next.js, Three.js, Supabase)*
+* **[Smart AgroTech](https://github.com/MarStamSudo)** – ESP32-based agricultural weather station with real-time sensor telemetry *(C/C++, ESP32, IoT)*
+* **[ARspace](https://github.com/MarStamSudo)** – No-code WebAR visualization platform for museums and cultural spaces *(Next.js, Three.js, Vercel)*
 
-- **[Aegean Overwatch](https://github.com/MarStamSudo/aegean-overwatch)** – OSINT tool for ADS-B air traffic analysis over the Aegean (in development)
-- **[YourLightAR](https://apps.shopify.com/yourlightar)** – Shopify app that converts product photos into 3D models viewable in AR. Live on the Shopify App Store.
-- **[Smart AgroTech](https://github.com/MarStamSudo/Smart_AgroTech_ESP32)** – ESP32-based agricultural weather station with real-time telemetry
-- **[ARspace](https://github.com/MarStamSudo/ARspace)** – No-code WebAR platform for museums
+### Skills
+* **Languages:** C, C++, Python, JavaScript, Bash, SQL
+* **Security & Systems:** Linux, Networking (TCP/IP, Wireshark, Nmap), Web Security (OWASP Top 10), OSINT
+* **Web & Cloud:** React, Next.js, Three.js, Supabase, Vercel, Git
+* **Hardware:** ESP32, Embedded Sensors
 
-## Skills
+### Background
+* Placed at the **Panhellenic FIRST LEGO League** robotics competition (2024), where my interest in Computer Science and systems engineering began.
+* Documenting security labs, tooling, and write-ups in [offsec-notes](https://github.com/MarStamSudo).
 
-- **Languages:** C, C++, Python, JavaScript, Bash
-- **Hardware:** ESP32, sensors
-- **Web:** React, Next.js, Three.js, Supabase, Vercel
-- **Security:** Linux
-
-## Background
-
-Placed at the Panhellenic FIRST LEGO League robotics competition (2024) and that's where my interested in Computer Science started.
-
-## Contact
-
-[Website](https://marstamsudo.github.io/) · [LinkedIn](https://www.linkedin.com/in/marinosstamatopoulos/) · marstamsolutions@gmail.com
+### Contact
+[Website](https://stamx.tech) · [LinkedIn](https://linkedin.com) · marstamsolutions@gmail.com
