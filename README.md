@@ -1,7 +1,7 @@
 # Marinos Stamatopoulos
 
 Informatics and Telecommunications student at the University of the Peloponnese
-(2nd year). Founder of STAMX Tech.
+(2nd year).
 
 My focus is cybersecurity, specifically offensive security. I'm also interested
 in OSINT. I'm currently building my foundations through TryHackMe and Hack The Box
@@ -17,13 +17,13 @@ alongside my studies.
 ## Skills
 
 - **Languages:** C, C++, Python, JavaScript, Bash
-- **Hardware:** ESP32, Arduino, sensors
+- **Hardware:** ESP32, sensors
 - **Web:** React, Next.js, Three.js, Supabase, Vercel
 - **Security:** Linux
 
 ## Background
 
-Placed at the Panhellenic FIRST LEGO League competition (2024) and that's where my interested in Computer Science started.
+Placed at the Panhellenic FIRST LEGO League robotics competition (2024) and that's where my interested in Computer Science started.
 
 ## Contact
 
